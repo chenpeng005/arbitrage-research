@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "trade_date": "20261130",
+  "previous_trade_date": "20261127",
+  "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+  "generated_at": "2026-11-30T08:46:17.785858+00:00",
+  "event_count": 3,
+  "events": [
+    {
+      "code": "159329",
+      "exchange": "SZSE",
+      "event_type": "CREATION_RESUMED",
+      "severity": "HIGH",
+      "message": "ETF creation changed from closed to open.",
+      "previous_value": null,
+      "current_value": null,
+      "trade_date": "20261130",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-11-30T08:46:16.337696+00:00"
+    },
+    {
+      "code": "511950",
+      "exchange": "SSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from NONE to CUMULATIVE.",
+      "previous_value": null,
+      "current_value": "CUMULATIVE",
+      "trade_date": "20261130",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-11-30T08:46:16.337696+00:00"
+    },
+    {
+      "code": "512870",
+      "exchange": "SSE",
+      "event_type": "CREATION_UNIT_REDUCED",
+      "severity": "MEDIUM",
+      "message": "Creation unit fell from 1000000 to 500000 shares.",
+      "previous_value": 1000000,
+      "current_value": 500000,
+      "trade_date": "20261130",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-11-30T08:46:16.337696+00:00"
+    }
+  ]
+}
