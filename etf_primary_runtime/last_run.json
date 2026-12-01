@@ -1,12 +1,12 @@
 {
   "status": "DIFF_COMPLETED",
-  "trade_date": "20261130",
-  "previous_trade_date": "20261127",
-  "event_count": 3,
-  "snapshot_sha256": "ab9eeb1d7a7b05e421c6fca011977c9587f0f5af9803d4d0e5910f3b231101b8",
-  "pcf_found_count": 1743,
+  "trade_date": "20261201",
+  "previous_trade_date": "20261130",
+  "event_count": 0,
+  "snapshot_sha256": "e6cea5ceceac9afcb020c56fde8bc180dcbba9482234ac6e8ac9d124d30c2fa4",
+  "pcf_found_count": 1744,
   "stale_count": 2,
   "missing_count": 0,
   "relay_age_seconds": 1,
-  "archive_path": "/tmp/etf-primary-runtime-state/etf_primary_runtime/snapshots/20261130.json.gz"
+  "archive_path": "/tmp/etf-primary-runtime-state/etf_primary_runtime/snapshots/20261201.json.gz"
 }
