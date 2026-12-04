@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "trade_date": "20261204",
+  "previous_trade_date": "20261202",
+  "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+  "generated_at": "2026-12-04T01:27:07.589304+00:00",
+  "event_count": 3,
+  "events": [
+    {
+      "code": "159329",
+      "exchange": "SZSE",
+      "event_type": "CREATION_SUSPENDED",
+      "severity": "LOW",
+      "message": "ETF creation changed from open to closed.",
+      "previous_value": null,
+      "current_value": null,
+      "trade_date": "20261204",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-04T01:27:06.178747+00:00"
+    },
+    {
+      "code": "560700",
+      "exchange": "SSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from NONE to CUMULATIVE.",
+      "previous_value": null,
+      "current_value": "CUMULATIVE",
+      "trade_date": "20261204",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-04T01:27:06.178747+00:00"
+    },
+    {
+      "code": "159307",
+      "exchange": "SZSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from NONE to CUMULATIVE.",
+      "previous_value": null,
+      "current_value": "CUMULATIVE",
+      "trade_date": "20261204",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-04T01:27:06.178747+00:00"
+    }
+  ]
+}
