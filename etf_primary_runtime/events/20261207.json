@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "trade_date": "20261207",
+  "previous_trade_date": "20261204",
+  "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+  "generated_at": "2026-12-07T08:38:07.385967+00:00",
+  "event_count": 3,
+  "events": [
+    {
+      "code": "159329",
+      "exchange": "SZSE",
+      "event_type": "CREATION_RESUMED",
+      "severity": "HIGH",
+      "message": "ETF creation changed from closed to open.",
+      "previous_value": null,
+      "current_value": null,
+      "trade_date": "20261207",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-07T08:38:05.967162+00:00"
+    },
+    {
+      "code": "511060",
+      "exchange": "SSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from NET to BOTH.",
+      "previous_value": "NET",
+      "current_value": "BOTH",
+      "trade_date": "20261207",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-07T08:38:05.967162+00:00"
+    },
+    {
+      "code": "511270",
+      "exchange": "SSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from NET to BOTH.",
+      "previous_value": "NET",
+      "current_value": "BOTH",
+      "trade_date": "20261207",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-07T08:38:05.967162+00:00"
+    }
+  ]
+}
