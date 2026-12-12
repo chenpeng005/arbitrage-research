@@ -1,0 +1,17 @@
+{
+  "relay_version": "lof-szse-official-relay-v1",
+  "fetched_at": "2026-12-12T07:09:51.257166+00:00",
+  "source": "SZSE_OFFICIAL",
+  "universe_count": 284,
+  "nav_count": 284,
+  "files": {
+    "universe": {
+      "filename": "szse_universe.json",
+      "sha256": "1df3bcb0b6fab4d886bc5898bf726391ae8e6b68601b15ccc527237f5902058a"
+    },
+    "nav": {
+      "filename": "szse_nav.json",
+      "sha256": "ff4d3c9d5668ebf77d434e549072882cb5af7451094336fe5f56458ba9121ad8"
+    }
+  }
+}
