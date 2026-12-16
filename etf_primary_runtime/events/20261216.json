@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "trade_date": "20261216",
+  "previous_trade_date": "20261214",
+  "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+  "generated_at": "2026-12-16T11:51:53.621773+00:00",
+  "event_count": 8,
+  "events": [
+    {
+      "code": "551520",
+      "exchange": "SSE",
+      "event_type": "TOTAL_CAPACITY_JUMP",
+      "severity": "HIGH",
+      "message": "Binding no-offset creation capacity (CUMULATIVE) increased from 500 to 1000 whole baskets.",
+      "previous_value": 500,
+      "current_value": 1000,
+      "trade_date": "20261216",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-16T11:51:51.908715+00:00"
+    },
+    {
+      "code": "159895",
+      "exchange": "SZSE",
+      "event_type": "CREATION_SUSPENDED",
+      "severity": "LOW",
+      "message": "ETF creation changed from open to closed.",
+      "previous_value": null,
+      "current_value": null,
+      "trade_date": "20261216",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-16T11:51:51.908715+00:00"
+    },
+    {
+      "code": "513400",
+      "exchange": "SSE",
+      "event_type": "ACCOUNT_DISTRIBUTION_IMPROVED",
+      "severity": "MEDIUM",
+      "message": "Minimum accounts required to fill no-offset executable capacity rose from 30 to 50.",
+      "previous_value": 30,
+      "current_value": 50,
+      "trade_date": "20261216",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-16T11:51:51.908715+00:00"
+    },
+    {
+      "code": "516920",
+      "exchange": "SSE",
+      "event_type": "CREATION_UNIT_REDUCED",
+      "severity": "MEDIUM",
+      "message": "Creation unit fell from 2500000 to 2000000 shares.",
+      "previous_value": 2500000,
+      "current_value": 2000000,
+      "trade_date": "20261216",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-16T11:51:51.908715+00:00"
+    },
+    {
+      "code": "561230",
+      "exchange": "SSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from NONE to CUMULATIVE.",
+      "previous_value": null,
+      "current_value": "CUMULATIVE",
+      "trade_date": "20261216",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-16T11:51:51.908715+00:00"
+    },
+    {
+      "code": "159513",
+      "exchange": "SZSE",
+      "event_type": "ACCOUNT_DISTRIBUTION_IMPROVED",
+      "severity": "MEDIUM",
+      "message": "Minimum accounts required to fill no-offset executable capacity rose from 15 to 20.",
+      "previous_value": 15,
+      "current_value": 20,
+      "trade_date": "20261216",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-16T11:51:51.908715+00:00"
+    },
+    {
+      "code": "159547",
+      "exchange": "SZSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from CUMULATIVE to NONE.",
+      "previous_value": "CUMULATIVE",
+      "current_value": null,
+      "trade_date": "20261216",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-16T11:51:51.908715+00:00"
+    },
+    {
+      "code": "159691",
+      "exchange": "SZSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from NONE to CUMULATIVE.",
+      "previous_value": null,
+      "current_value": "CUMULATIVE",
+      "trade_date": "20261216",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-16T11:51:51.908715+00:00"
+    }
+  ]
+}
