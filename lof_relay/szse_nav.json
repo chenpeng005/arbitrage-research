@@ -1,0 +1,2279 @@
+{
+  "source": "SZSE_OFFICIAL",
+  "fetched_at": "2026-12-17T06:23:16.399177+00:00",
+  "count": 284,
+  "rows": [
+    {
+      "code": "160105",
+      "exchange": "SZSE",
+      "nav": "1.1348",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:38.867469+00:00"
+    },
+    {
+      "code": "160106",
+      "exchange": "SZSE",
+      "nav": "1.3592",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:38.865342+00:00"
+    },
+    {
+      "code": "160119",
+      "exchange": "SZSE",
+      "nav": "1.8892",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:38.866785+00:00"
+    },
+    {
+      "code": "160125",
+      "exchange": "SZSE",
+      "nav": "1.3661",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:38.865989+00:00"
+    },
+    {
+      "code": "160127",
+      "exchange": "SZSE",
+      "nav": "0.8582",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:38.864085+00:00"
+    },
+    {
+      "code": "160128",
+      "exchange": "SZSE",
+      "nav": "1.0200",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:38.870028+00:00"
+    },
+    {
+      "code": "160133",
+      "exchange": "SZSE",
+      "nav": "4.1688",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:40.967958+00:00"
+    },
+    {
+      "code": "160135",
+      "exchange": "SZSE",
+      "nav": "1.0033",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:40.889322+00:00"
+    },
+    {
+      "code": "160140",
+      "exchange": "SZSE",
+      "nav": "1.4034",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:40.899966+00:00"
+    },
+    {
+      "code": "160142",
+      "exchange": "SZSE",
+      "nav": "0.9684",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:40.923046+00:00"
+    },
+    {
+      "code": "160143",
+      "exchange": "SZSE",
+      "nav": "1.1776",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:41.110278+00:00"
+    },
+    {
+      "code": "160211",
+      "exchange": "SZSE",
+      "nav": "2.5540",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:41.117023+00:00"
+    },
+    {
+      "code": "160212",
+      "exchange": "SZSE",
+      "nav": "3.9081",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:42.902823+00:00"
+    },
+    {
+      "code": "160215",
+      "exchange": "SZSE",
+      "nav": "3.1980",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:43.037517+00:00"
+    },
+    {
+      "code": "160216",
+      "exchange": "SZSE",
+      "nav": "0.5410",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:42.927028+00:00"
+    },
+    {
+      "code": "160218",
+      "exchange": "SZSE",
+      "nav": "0.5350",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:42.988648+00:00"
+    },
+    {
+      "code": "160219",
+      "exchange": "SZSE",
+      "nav": "0.5592",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:43.168863+00:00"
+    },
+    {
+      "code": "160220",
+      "exchange": "SZSE",
+      "nav": "4.0787",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:43.235332+00:00"
+    },
+    {
+      "code": "160221",
+      "exchange": "SZSE",
+      "nav": "1.7053",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:44.956926+00:00"
+    },
+    {
+      "code": "160222",
+      "exchange": "SZSE",
+      "nav": "0.7279",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:44.913683+00:00"
+    },
+    {
+      "code": "160223",
+      "exchange": "SZSE",
+      "nav": "1.3579",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:45.042342+00:00"
+    },
+    {
+      "code": "160225",
+      "exchange": "SZSE",
+      "nav": "1.3864",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:45.005737+00:00"
+    },
+    {
+      "code": "160311",
+      "exchange": "SZSE",
+      "nav": "1.2660",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:45.345540+00:00"
+    },
+    {
+      "code": "160314",
+      "exchange": "SZSE",
+      "nav": "1.1010",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:45.455623+00:00"
+    },
+    {
+      "code": "160322",
+      "exchange": "SZSE",
+      "nav": "0.8769",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:47.177390+00:00"
+    },
+    {
+      "code": "160323",
+      "exchange": "SZSE",
+      "nav": "1.6804",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:47.062107+00:00"
+    },
+    {
+      "code": "160324",
+      "exchange": "SZSE",
+      "nav": "2.7314",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:47.010628+00:00"
+    },
+    {
+      "code": "160325",
+      "exchange": "SZSE",
+      "nav": "1.1311",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:47.319685+00:00"
+    },
+    {
+      "code": "160326",
+      "exchange": "SZSE",
+      "nav": "0.8498",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:47.439511+00:00"
+    },
+    {
+      "code": "160416",
+      "exchange": "SZSE",
+      "nav": "2.0008",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:47.827328+00:00"
+    },
+    {
+      "code": "160421",
+      "exchange": "SZSE",
+      "nav": "1.2789",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:49.041380+00:00"
+    },
+    {
+      "code": "160505",
+      "exchange": "SZSE",
+      "nav": "0.8860",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:49.081086+00:00"
+    },
+    {
+      "code": "160512",
+      "exchange": "SZSE",
+      "nav": "2.0620",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:49.161504+00:00"
+    },
+    {
+      "code": "160513",
+      "exchange": "SZSE",
+      "nav": "2.1882",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:49.406145+00:00"
+    },
+    {
+      "code": "160515",
+      "exchange": "SZSE",
+      "nav": "1.0472",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:49.476610+00:00"
+    },
+    {
+      "code": "160518",
+      "exchange": "SZSE",
+      "nav": "2.1150",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:49.922604+00:00"
+    },
+    {
+      "code": "160526",
+      "exchange": "SZSE",
+      "nav": "1.2188",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:51.026921+00:00"
+    },
+    {
+      "code": "160527",
+      "exchange": "SZSE",
+      "nav": "0.6519",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:51.075425+00:00"
+    },
+    {
+      "code": "160529",
+      "exchange": "SZSE",
+      "nav": "1.1200",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:51.325382+00:00"
+    },
+    {
+      "code": "160607",
+      "exchange": "SZSE",
+      "nav": "0.7440",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:51.553599+00:00"
+    },
+    {
+      "code": "160610",
+      "exchange": "SZSE",
+      "nav": "1.1210",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:51.500428+00:00"
+    },
+    {
+      "code": "160611",
+      "exchange": "SZSE",
+      "nav": "1.3256",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:52.050591+00:00"
+    },
+    {
+      "code": "160613",
+      "exchange": "SZSE",
+      "nav": "1.2795",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:53.257808+00:00"
+    },
+    {
+      "code": "160615",
+      "exchange": "SZSE",
+      "nav": "1.2375",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:53.179162+00:00"
+    },
+    {
+      "code": "160616",
+      "exchange": "SZSE",
+      "nav": "1.9873",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:53.401224+00:00"
+    },
+    {
+      "code": "160617",
+      "exchange": "SZSE",
+      "nav": "1.1078",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:53.513515+00:00"
+    },
+    {
+      "code": "160618",
+      "exchange": "SZSE",
+      "nav": "1.6347",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:53.567835+00:00"
+    },
+    {
+      "code": "160620",
+      "exchange": "SZSE",
+      "nav": "2.3440",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:54.180885+00:00"
+    },
+    {
+      "code": "160621",
+      "exchange": "SZSE",
+      "nav": "1.4062",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:55.312085+00:00"
+    },
+    {
+      "code": "160622",
+      "exchange": "SZSE",
+      "nav": "1.1372",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:55.254905+00:00"
+    },
+    {
+      "code": "160625",
+      "exchange": "SZSE",
+      "nav": "0.7691",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:55.383385+00:00"
+    },
+    {
+      "code": "160626",
+      "exchange": "SZSE",
+      "nav": "1.2674",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:55.478798+00:00"
+    },
+    {
+      "code": "160628",
+      "exchange": "SZSE",
+      "nav": "0.4565",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:55.550638+00:00"
+    },
+    {
+      "code": "160629",
+      "exchange": "SZSE",
+      "nav": "0.9562",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:56.192094+00:00"
+    },
+    {
+      "code": "160630",
+      "exchange": "SZSE",
+      "nav": "0.8237",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:57.261416+00:00"
+    },
+    {
+      "code": "160631",
+      "exchange": "SZSE",
+      "nav": "1.4967",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:57.452685+00:00"
+    },
+    {
+      "code": "160632",
+      "exchange": "SZSE",
+      "nav": "0.2942",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:57.433068+00:00"
+    },
+    {
+      "code": "160633",
+      "exchange": "SZSE",
+      "nav": "0.9533",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:57.504369+00:00"
+    },
+    {
+      "code": "160635",
+      "exchange": "SZSE",
+      "nav": "0.8826",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:57.758022+00:00"
+    },
+    {
+      "code": "160637",
+      "exchange": "SZSE",
+      "nav": "1.1199",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:58.294007+00:00"
+    },
+    {
+      "code": "160638",
+      "exchange": "SZSE",
+      "nav": "2.5572",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:59.350380+00:00"
+    },
+    {
+      "code": "160639",
+      "exchange": "SZSE",
+      "nav": "0.8438",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:59.464706+00:00"
+    },
+    {
+      "code": "160641",
+      "exchange": "SZSE",
+      "nav": "101.4315",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:59.445059+00:00"
+    },
+    {
+      "code": "160642",
+      "exchange": "SZSE",
+      "nav": "2.4173",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:59.604651+00:00"
+    },
+    {
+      "code": "160643",
+      "exchange": "SZSE",
+      "nav": "0.9734",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:23:59.999923+00:00"
+    },
+    {
+      "code": "160644",
+      "exchange": "SZSE",
+      "nav": "1.2502",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:00.446219+00:00"
+    },
+    {
+      "code": "160706",
+      "exchange": "SZSE",
+      "nav": "1.0467",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:01.605400+00:00"
+    },
+    {
+      "code": "160716",
+      "exchange": "SZSE",
+      "nav": "2.1474",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:01.546119+00:00"
+    },
+    {
+      "code": "160717",
+      "exchange": "SZSE",
+      "nav": "0.6443",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:01.589418+00:00"
+    },
+    {
+      "code": "160719",
+      "exchange": "SZSE",
+      "nav": "1.6310",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:01.672056+00:00"
+    },
+    {
+      "code": "160722",
+      "exchange": "SZSE",
+      "nav": "1.6763",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:02.054055+00:00"
+    },
+    {
+      "code": "160723",
+      "exchange": "SZSE",
+      "nav": "2.0412",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:02.657074+00:00"
+    },
+    {
+      "code": "160726",
+      "exchange": "SZSE",
+      "nav": "0.9114",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:03.573104+00:00"
+    },
+    {
+      "code": "160805",
+      "exchange": "SZSE",
+      "nav": "0.6152",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:03.625050+00:00"
+    },
+    {
+      "code": "160806",
+      "exchange": "SZSE",
+      "nav": "1.8033",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:03.621051+00:00"
+    },
+    {
+      "code": "160807",
+      "exchange": "SZSE",
+      "nav": "1.6079",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:03.867266+00:00"
+    },
+    {
+      "code": "160812",
+      "exchange": "SZSE",
+      "nav": "1.9780",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:04.078909+00:00"
+    },
+    {
+      "code": "160813",
+      "exchange": "SZSE",
+      "nav": "1.4370",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:04.662829+00:00"
+    },
+    {
+      "code": "160910",
+      "exchange": "SZSE",
+      "nav": "0.9670",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:05.584859+00:00"
+    },
+    {
+      "code": "160916",
+      "exchange": "SZSE",
+      "nav": "4.4630",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:05.718015+00:00"
+    },
+    {
+      "code": "160918",
+      "exchange": "SZSE",
+      "nav": "2.5977",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:05.605304+00:00"
+    },
+    {
+      "code": "160919",
+      "exchange": "SZSE",
+      "nav": "3.1727",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:05.972787+00:00"
+    },
+    {
+      "code": "160921",
+      "exchange": "SZSE",
+      "nav": "1.3362",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:06.206086+00:00"
+    },
+    {
+      "code": "160924",
+      "exchange": "SZSE",
+      "nav": "0.8674",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:06.675926+00:00"
+    },
+    {
+      "code": "160925",
+      "exchange": "SZSE",
+      "nav": "1.1412",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:07.640886+00:00"
+    },
+    {
+      "code": "160926",
+      "exchange": "SZSE",
+      "nav": "0.9065",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:07.677926+00:00"
+    },
+    {
+      "code": "161005",
+      "exchange": "SZSE",
+      "nav": "2.5397",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:07.959462+00:00"
+    },
+    {
+      "code": "161010",
+      "exchange": "SZSE",
+      "nav": "0.9730",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:08.111666+00:00"
+    },
+    {
+      "code": "161014",
+      "exchange": "SZSE",
+      "nav": "1.4350",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:08.212281+00:00"
+    },
+    {
+      "code": "161015",
+      "exchange": "SZSE",
+      "nav": "1.3096",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:08.698503+00:00"
+    },
+    {
+      "code": "161017",
+      "exchange": "SZSE",
+      "nav": "2.1950",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:09.754227+00:00"
+    },
+    {
+      "code": "161019",
+      "exchange": "SZSE",
+      "nav": "1.1493",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:09.641567+00:00"
+    },
+    {
+      "code": "161024",
+      "exchange": "SZSE",
+      "nav": "0.9370",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:09.916672+00:00"
+    },
+    {
+      "code": "161025",
+      "exchange": "SZSE",
+      "nav": "1.1670",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:10.141426+00:00"
+    },
+    {
+      "code": "161026",
+      "exchange": "SZSE",
+      "nav": "1.0910",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:10.265816+00:00"
+    },
+    {
+      "code": "161027",
+      "exchange": "SZSE",
+      "nav": "0.9210",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:10.686138+00:00"
+    },
+    {
+      "code": "161028",
+      "exchange": "SZSE",
+      "nav": "0.7980",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:11.685356+00:00"
+    },
+    {
+      "code": "161029",
+      "exchange": "SZSE",
+      "nav": "1.9460",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:11.780103+00:00"
+    },
+    {
+      "code": "161030",
+      "exchange": "SZSE",
+      "nav": "0.9000",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:12.074161+00:00"
+    },
+    {
+      "code": "161031",
+      "exchange": "SZSE",
+      "nav": "1.2810",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:12.196249+00:00"
+    },
+    {
+      "code": "161032",
+      "exchange": "SZSE",
+      "nav": "2.2320",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:12.474005+00:00"
+    },
+    {
+      "code": "161033",
+      "exchange": "SZSE",
+      "nav": "1.5150",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:12.705157+00:00"
+    },
+    {
+      "code": "161035",
+      "exchange": "SZSE",
+      "nav": "1.2520",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:13.726797+00:00"
+    },
+    {
+      "code": "161036",
+      "exchange": "SZSE",
+      "nav": "0.6163",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:13.803279+00:00"
+    },
+    {
+      "code": "161037",
+      "exchange": "SZSE",
+      "nav": "2.2314",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:14.274179+00:00"
+    },
+    {
+      "code": "161038",
+      "exchange": "SZSE",
+      "nav": "1.2471",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:14.183655+00:00"
+    },
+    {
+      "code": "161039",
+      "exchange": "SZSE",
+      "nav": "2.2334",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:14.759537+00:00"
+    },
+    {
+      "code": "161040",
+      "exchange": "SZSE",
+      "nav": "1.5606",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:14.705047+00:00"
+    },
+    {
+      "code": "161115",
+      "exchange": "SZSE",
+      "nav": "1.7413",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:15.728019+00:00"
+    },
+    {
+      "code": "161116",
+      "exchange": "SZSE",
+      "nav": "1.3562",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:15.875462+00:00"
+    },
+    {
+      "code": "161117",
+      "exchange": "SZSE",
+      "nav": "1.0390",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:16.209099+00:00"
+    },
+    {
+      "code": "161118",
+      "exchange": "SZSE",
+      "nav": "1.2654",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:16.293885+00:00"
+    },
+    {
+      "code": "161119",
+      "exchange": "SZSE",
+      "nav": "1.8335",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:16.784569+00:00"
+    },
+    {
+      "code": "161121",
+      "exchange": "SZSE",
+      "nav": "1.7750",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:16.925806+00:00"
+    },
+    {
+      "code": "161122",
+      "exchange": "SZSE",
+      "nav": "0.5207",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:17.763718+00:00"
+    },
+    {
+      "code": "161123",
+      "exchange": "SZSE",
+      "nav": "1.2098",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:17.843339+00:00"
+    },
+    {
+      "code": "161124",
+      "exchange": "SZSE",
+      "nav": "0.7651",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:18.304614+00:00"
+    },
+    {
+      "code": "161125",
+      "exchange": "SZSE",
+      "nav": "2.8185",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:18.267985+00:00"
+    },
+    {
+      "code": "161126",
+      "exchange": "SZSE",
+      "nav": "2.2123",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:18.850758+00:00"
+    },
+    {
+      "code": "161127",
+      "exchange": "SZSE",
+      "nav": "2.0249",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:18.992601+00:00"
+    },
+    {
+      "code": "161128",
+      "exchange": "SZSE",
+      "nav": "5.5065",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:19.799804+00:00"
+    },
+    {
+      "code": "161129",
+      "exchange": "SZSE",
+      "nav": "1.6886",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:19.813820+00:00"
+    },
+    {
+      "code": "161130",
+      "exchange": "SZSE",
+      "nav": "3.8813",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:20.263007+00:00"
+    },
+    {
+      "code": "161131",
+      "exchange": "SZSE",
+      "nav": "0.9049",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:20.265859+00:00"
+    },
+    {
+      "code": "161132",
+      "exchange": "SZSE",
+      "nav": "2.1712",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:20.845429+00:00"
+    },
+    {
+      "code": "161133",
+      "exchange": "SZSE",
+      "nav": "1.3868",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:20.984010+00:00"
+    },
+    {
+      "code": "161216",
+      "exchange": "SZSE",
+      "nav": "1.3646",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:21.851962+00:00"
+    },
+    {
+      "code": "161217",
+      "exchange": "SZSE",
+      "nav": "1.8442",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:21.878405+00:00"
+    },
+    {
+      "code": "161219",
+      "exchange": "SZSE",
+      "nav": "3.2660",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:22.377458+00:00"
+    },
+    {
+      "code": "161222",
+      "exchange": "SZSE",
+      "nav": "2.8873",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:22.237535+00:00"
+    },
+    {
+      "code": "161224",
+      "exchange": "SZSE",
+      "nav": "0.9616",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:23.085990+00:00"
+    },
+    {
+      "code": "161225",
+      "exchange": "SZSE",
+      "nav": "2.4766",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:23.109985+00:00"
+    },
+    {
+      "code": "161226",
+      "exchange": "SZSE",
+      "nav": "1.1437",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:23.880040+00:00"
+    },
+    {
+      "code": "161227",
+      "exchange": "SZSE",
+      "nav": "1.2584",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:23.994443+00:00"
+    },
+    {
+      "code": "161229",
+      "exchange": "SZSE",
+      "nav": "1.3293",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:24.219271+00:00"
+    },
+    {
+      "code": "161232",
+      "exchange": "SZSE",
+      "nav": "1.2516",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:24.370585+00:00"
+    },
+    {
+      "code": "161233",
+      "exchange": "SZSE",
+      "nav": "1.7033",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:25.247807+00:00"
+    },
+    {
+      "code": "161505",
+      "exchange": "SZSE",
+      "nav": "1.2880",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:25.237454+00:00"
+    },
+    {
+      "code": "161607",
+      "exchange": "SZSE",
+      "nav": "1.0500",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:25.874518+00:00"
+    },
+    {
+      "code": "161610",
+      "exchange": "SZSE",
+      "nav": "1.3100",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:26.223345+00:00"
+    },
+    {
+      "code": "161614",
+      "exchange": "SZSE",
+      "nav": "1.1292",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:26.209355+00:00"
+    },
+    {
+      "code": "161626",
+      "exchange": "SZSE",
+      "nav": "1.0376",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:26.360307+00:00"
+    },
+    {
+      "code": "161631",
+      "exchange": "SZSE",
+      "nav": "2.2249",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:27.289403+00:00"
+    },
+    {
+      "code": "161706",
+      "exchange": "SZSE",
+      "nav": "3.8392",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:27.276720+00:00"
+    },
+    {
+      "code": "161713",
+      "exchange": "SZSE",
+      "nav": "1.0451",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:27.961012+00:00"
+    },
+    {
+      "code": "161715",
+      "exchange": "SZSE",
+      "nav": "1.9405",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:28.399012+00:00"
+    },
+    {
+      "code": "161716",
+      "exchange": "SZSE",
+      "nav": "1.6438",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:28.236886+00:00"
+    },
+    {
+      "code": "161720",
+      "exchange": "SZSE",
+      "nav": "1.0277",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:28.361389+00:00"
+    },
+    {
+      "code": "161722",
+      "exchange": "SZSE",
+      "nav": "1.3930",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:29.366151+00:00"
+    },
+    {
+      "code": "161724",
+      "exchange": "SZSE",
+      "nav": "2.1713",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:29.274708+00:00"
+    },
+    {
+      "code": "161725",
+      "exchange": "SZSE",
+      "nav": "0.6138",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:30.006656+00:00"
+    },
+    {
+      "code": "161726",
+      "exchange": "SZSE",
+      "nav": "0.3638",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:30.414903+00:00"
+    },
+    {
+      "code": "161727",
+      "exchange": "SZSE",
+      "nav": "1.5590",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:30.396600+00:00"
+    },
+    {
+      "code": "161728",
+      "exchange": "SZSE",
+      "nav": "1.3959",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:30.522060+00:00"
+    },
+    {
+      "code": "161729",
+      "exchange": "SZSE",
+      "nav": "1.8563",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:31.316887+00:00"
+    },
+    {
+      "code": "161810",
+      "exchange": "SZSE",
+      "nav": "3.7750",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:31.386722+00:00"
+    },
+    {
+      "code": "161811",
+      "exchange": "SZSE",
+      "nav": "0.9412",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:32.101759+00:00"
+    },
+    {
+      "code": "161812",
+      "exchange": "SZSE",
+      "nav": "1.0710",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:32.649462+00:00"
+    },
+    {
+      "code": "161815",
+      "exchange": "SZSE",
+      "nav": "0.9900",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:32.597934+00:00"
+    },
+    {
+      "code": "161816",
+      "exchange": "SZSE",
+      "nav": "0.8699",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:32.711466+00:00"
+    },
+    {
+      "code": "161820",
+      "exchange": "SZSE",
+      "nav": "1.1701",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:33.306132+00:00"
+    },
+    {
+      "code": "161831",
+      "exchange": "SZSE",
+      "nav": "0.6307",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:33.358423+00:00"
+    },
+    {
+      "code": "161834",
+      "exchange": "SZSE",
+      "nav": "1.8200",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:34.094520+00:00"
+    },
+    {
+      "code": "161837",
+      "exchange": "SZSE",
+      "nav": "1.0021",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:34.598025+00:00"
+    },
+    {
+      "code": "161903",
+      "exchange": "SZSE",
+      "nav": "1.5759",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:34.683582+00:00"
+    },
+    {
+      "code": "161908",
+      "exchange": "SZSE",
+      "nav": "1.1964",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:34.711596+00:00"
+    },
+    {
+      "code": "161912",
+      "exchange": "SZSE",
+      "nav": "3.5417",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:35.375163+00:00"
+    },
+    {
+      "code": "161914",
+      "exchange": "SZSE",
+      "nav": "0.8096",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:35.433144+00:00"
+    },
+    {
+      "code": "162006",
+      "exchange": "SZSE",
+      "nav": "1.4503",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:36.125533+00:00"
+    },
+    {
+      "code": "162105",
+      "exchange": "SZSE",
+      "nav": "1.3440",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:36.838050+00:00"
+    },
+    {
+      "code": "162108",
+      "exchange": "SZSE",
+      "nav": "1.3510",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:36.832287+00:00"
+    },
+    {
+      "code": "162207",
+      "exchange": "SZSE",
+      "nav": "1.1323",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:36.765646+00:00"
+    },
+    {
+      "code": "162215",
+      "exchange": "SZSE",
+      "nav": "1.0730",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:37.378657+00:00"
+    },
+    {
+      "code": "162216",
+      "exchange": "SZSE",
+      "nav": "1.4275",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:37.452852+00:00"
+    },
+    {
+      "code": "162307",
+      "exchange": "SZSE",
+      "nav": "1.3469",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:38.152868+00:00"
+    },
+    {
+      "code": "162411",
+      "exchange": "SZSE",
+      "nav": "0.7952",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:38.985889+00:00"
+    },
+    {
+      "code": "162412",
+      "exchange": "SZSE",
+      "nav": "0.5864",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:38.828895+00:00"
+    },
+    {
+      "code": "162414",
+      "exchange": "SZSE",
+      "nav": "1.8855",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:38.896952+00:00"
+    },
+    {
+      "code": "162415",
+      "exchange": "SZSE",
+      "nav": "2.7550",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:39.489732+00:00"
+    },
+    {
+      "code": "162509",
+      "exchange": "SZSE",
+      "nav": "0.8607",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:39.482886+00:00"
+    },
+    {
+      "code": "162605",
+      "exchange": "SZSE",
+      "nav": "1.2370",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:40.163205+00:00"
+    },
+    {
+      "code": "162607",
+      "exchange": "SZSE",
+      "nav": "0.4950",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:40.828708+00:00"
+    },
+    {
+      "code": "162703",
+      "exchange": "SZSE",
+      "nav": "1.7333",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:40.938925+00:00"
+    },
+    {
+      "code": "162711",
+      "exchange": "SZSE",
+      "nav": "1.5956",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:41.086600+00:00"
+    },
+    {
+      "code": "162712",
+      "exchange": "SZSE",
+      "nav": "1.4265",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:41.639737+00:00"
+    },
+    {
+      "code": "162715",
+      "exchange": "SZSE",
+      "nav": "1.1824",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:41.537663+00:00"
+    },
+    {
+      "code": "162719",
+      "exchange": "SZSE",
+      "nav": "2.6427",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:42.180900+00:00"
+    },
+    {
+      "code": "162720",
+      "exchange": "SZSE",
+      "nav": "0.9554",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:42.865356+00:00"
+    },
+    {
+      "code": "162721",
+      "exchange": "SZSE",
+      "nav": "1.0733",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:42.920721+00:00"
+    },
+    {
+      "code": "163001",
+      "exchange": "SZSE",
+      "nav": "1.3030",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:43.070561+00:00"
+    },
+    {
+      "code": "163003",
+      "exchange": "SZSE",
+      "nav": "0.6762",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:43.563174+00:00"
+    },
+    {
+      "code": "163005",
+      "exchange": "SZSE",
+      "nav": "1.0315",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:43.648118+00:00"
+    },
+    {
+      "code": "163109",
+      "exchange": "SZSE",
+      "nav": "0.6155",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:44.187542+00:00"
+    },
+    {
+      "code": "163110",
+      "exchange": "SZSE",
+      "nav": "2.0899",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:44.959328+00:00"
+    },
+    {
+      "code": "163111",
+      "exchange": "SZSE",
+      "nav": "1.2489",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:44.958305+00:00"
+    },
+    {
+      "code": "163113",
+      "exchange": "SZSE",
+      "nav": "0.8251",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:45.223630+00:00"
+    },
+    {
+      "code": "163114",
+      "exchange": "SZSE",
+      "nav": "1.0047",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:45.610014+00:00"
+    },
+    {
+      "code": "163115",
+      "exchange": "SZSE",
+      "nav": "0.9594",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:45.605804+00:00"
+    },
+    {
+      "code": "163116",
+      "exchange": "SZSE",
+      "nav": "1.4328",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:46.174615+00:00"
+    },
+    {
+      "code": "163118",
+      "exchange": "SZSE",
+      "nav": "0.6569",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:46.954566+00:00"
+    },
+    {
+      "code": "163208",
+      "exchange": "SZSE",
+      "nav": "1.2440",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:47.048890+00:00"
+    },
+    {
+      "code": "163302",
+      "exchange": "SZSE",
+      "nav": "0.9459",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:47.252208+00:00"
+    },
+    {
+      "code": "163402",
+      "exchange": "SZSE",
+      "nav": "0.7319",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:47.583801+00:00"
+    },
+    {
+      "code": "163406",
+      "exchange": "SZSE",
+      "nav": "1.9808",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:47.594578+00:00"
+    },
+    {
+      "code": "163407",
+      "exchange": "SZSE",
+      "nav": "2.4947",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:48.165502+00:00"
+    },
+    {
+      "code": "163409",
+      "exchange": "SZSE",
+      "nav": "1.1920",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:49.022222+00:00"
+    },
+    {
+      "code": "163412",
+      "exchange": "SZSE",
+      "nav": "2.9390",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:49.082613+00:00"
+    },
+    {
+      "code": "163415",
+      "exchange": "SZSE",
+      "nav": "4.3930",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:49.257638+00:00"
+    },
+    {
+      "code": "163417",
+      "exchange": "SZSE",
+      "nav": "1.7430",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:49.576540+00:00"
+    },
+    {
+      "code": "163418",
+      "exchange": "SZSE",
+      "nav": "0.7667",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:49.596675+00:00"
+    },
+    {
+      "code": "163503",
+      "exchange": "SZSE",
+      "nav": "0.3441",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:50.145983+00:00"
+    },
+    {
+      "code": "163801",
+      "exchange": "SZSE",
+      "nav": "0.6914",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:51.041572+00:00"
+    },
+    {
+      "code": "163819",
+      "exchange": "SZSE",
+      "nav": "1.2001",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:51.139939+00:00"
+    },
+    {
+      "code": "163821",
+      "exchange": "SZSE",
+      "nav": "1.9053",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:51.376022+00:00"
+    },
+    {
+      "code": "163907",
+      "exchange": "SZSE",
+      "nav": "0.7970",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:51.644844+00:00"
+    },
+    {
+      "code": "164105",
+      "exchange": "SZSE",
+      "nav": "1.5651",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:51.624672+00:00"
+    },
+    {
+      "code": "164206",
+      "exchange": "SZSE",
+      "nav": "1.5719",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:52.229409+00:00"
+    },
+    {
+      "code": "164208",
+      "exchange": "SZSE",
+      "nav": "1.4017",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:53.069433+00:00"
+    },
+    {
+      "code": "164210",
+      "exchange": "SZSE",
+      "nav": "1.2612",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:53.129539+00:00"
+    },
+    {
+      "code": "164403",
+      "exchange": "SZSE",
+      "nav": "0.9099",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:53.362755+00:00"
+    },
+    {
+      "code": "164508",
+      "exchange": "SZSE",
+      "nav": "1.1170",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:53.592100+00:00"
+    },
+    {
+      "code": "164509",
+      "exchange": "SZSE",
+      "nav": "0.7041",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:53.593410+00:00"
+    },
+    {
+      "code": "164606",
+      "exchange": "SZSE",
+      "nav": "1.2067",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:54.338203+00:00"
+    },
+    {
+      "code": "164701",
+      "exchange": "SZSE",
+      "nav": "1.4160",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:55.075148+00:00"
+    },
+    {
+      "code": "164703",
+      "exchange": "SZSE",
+      "nav": "0.8784",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:55.146757+00:00"
+    },
+    {
+      "code": "164705",
+      "exchange": "SZSE",
+      "nav": "0.9847",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:55.342686+00:00"
+    },
+    {
+      "code": "164808",
+      "exchange": "SZSE",
+      "nav": "1.1012",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:55.579935+00:00"
+    },
+    {
+      "code": "164810",
+      "exchange": "SZSE",
+      "nav": "1.0271",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:55.586876+00:00"
+    },
+    {
+      "code": "164814",
+      "exchange": "SZSE",
+      "nav": "0.8860",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:56.562191+00:00"
+    },
+    {
+      "code": "164824",
+      "exchange": "SZSE",
+      "nav": "1.3772",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:57.067659+00:00"
+    },
+    {
+      "code": "164902",
+      "exchange": "SZSE",
+      "nav": "1.1240",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:57.268297+00:00"
+    },
+    {
+      "code": "164906",
+      "exchange": "SZSE",
+      "nav": "0.7906",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:57.343298+00:00"
+    },
+    {
+      "code": "165309",
+      "exchange": "SZSE",
+      "nav": "1.7184",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:57.638080+00:00"
+    },
+    {
+      "code": "165311",
+      "exchange": "SZSE",
+      "nav": "1.7405",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:57.602685+00:00"
+    },
+    {
+      "code": "165313",
+      "exchange": "SZSE",
+      "nav": "3.2620",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:58.633532+00:00"
+    },
+    {
+      "code": "165508",
+      "exchange": "SZSE",
+      "nav": "2.1535",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:59.175417+00:00"
+    },
+    {
+      "code": "165509",
+      "exchange": "SZSE",
+      "nav": "1.2452",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:59.323738+00:00"
+    },
+    {
+      "code": "165511",
+      "exchange": "SZSE",
+      "nav": "1.8946",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:59.353899+00:00"
+    },
+    {
+      "code": "165513",
+      "exchange": "SZSE",
+      "nav": "0.8397",
+      "nav_date": "2026-12-15",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:59.695675+00:00"
+    },
+    {
+      "code": "165515",
+      "exchange": "SZSE",
+      "nav": "1.1606",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:24:59.595621+00:00"
+    },
+    {
+      "code": "165516",
+      "exchange": "SZSE",
+      "nav": "4.8060",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:00.657009+00:00"
+    },
+    {
+      "code": "165517",
+      "exchange": "SZSE",
+      "nav": "1.0083",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:01.192792+00:00"
+    },
+    {
+      "code": "165519",
+      "exchange": "SZSE",
+      "nav": "1.0314",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:01.360220+00:00"
+    },
+    {
+      "code": "165520",
+      "exchange": "SZSE",
+      "nav": "2.1495",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:01.366424+00:00"
+    },
+    {
+      "code": "165521",
+      "exchange": "SZSE",
+      "nav": "1.2760",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:01.629379+00:00"
+    },
+    {
+      "code": "165522",
+      "exchange": "SZSE",
+      "nav": "1.1534",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:01.875465+00:00"
+    },
+    {
+      "code": "165525",
+      "exchange": "SZSE",
+      "nav": "0.6391",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:02.689766+00:00"
+    },
+    {
+      "code": "165528",
+      "exchange": "SZSE",
+      "nav": "1.6558",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:03.183657+00:00"
+    },
+    {
+      "code": "166001",
+      "exchange": "SZSE",
+      "nav": "1.3921",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:03.310140+00:00"
+    },
+    {
+      "code": "166006",
+      "exchange": "SZSE",
+      "nav": "2.1978",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:03.316867+00:00"
+    },
+    {
+      "code": "166008",
+      "exchange": "SZSE",
+      "nav": "1.1385",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:03.716788+00:00"
+    },
+    {
+      "code": "166009",
+      "exchange": "SZSE",
+      "nav": "3.0209",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:04.060987+00:00"
+    },
+    {
+      "code": "166011",
+      "exchange": "SZSE",
+      "nav": "2.3518",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:04.681840+00:00"
+    },
+    {
+      "code": "166016",
+      "exchange": "SZSE",
+      "nav": "1.1355",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:05.364223+00:00"
+    },
+    {
+      "code": "166023",
+      "exchange": "SZSE",
+      "nav": "1.0504",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:05.358283+00:00"
+    },
+    {
+      "code": "166024",
+      "exchange": "SZSE",
+      "nav": "0.9092",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:05.343654+00:00"
+    },
+    {
+      "code": "166025",
+      "exchange": "SZSE",
+      "nav": "0.6960",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:05.809151+00:00"
+    },
+    {
+      "code": "166027",
+      "exchange": "SZSE",
+      "nav": "0.6832",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:06.229606+00:00"
+    },
+    {
+      "code": "166105",
+      "exchange": "SZSE",
+      "nav": "0.9880",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:06.709904+00:00"
+    },
+    {
+      "code": "166107",
+      "exchange": "SZSE",
+      "nav": "1.1949",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:07.367991+00:00"
+    },
+    {
+      "code": "166401",
+      "exchange": "SZSE",
+      "nav": "1.1442",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:07.493647+00:00"
+    },
+    {
+      "code": "167001",
+      "exchange": "SZSE",
+      "nav": "1.7669",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:07.557927+00:00"
+    },
+    {
+      "code": "167002",
+      "exchange": "SZSE",
+      "nav": "4.1360",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:07.904768+00:00"
+    },
+    {
+      "code": "167003",
+      "exchange": "SZSE",
+      "nav": "1.1830",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:08.232181+00:00"
+    },
+    {
+      "code": "167301",
+      "exchange": "SZSE",
+      "nav": "1.0520",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:08.698052+00:00"
+    },
+    {
+      "code": "167302",
+      "exchange": "SZSE",
+      "nav": "0.8657",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:09.380344+00:00"
+    },
+    {
+      "code": "167501",
+      "exchange": "SZSE",
+      "nav": "1.0610",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:09.467160+00:00"
+    },
+    {
+      "code": "167506",
+      "exchange": "SZSE",
+      "nav": "1.3826",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:09.689791+00:00"
+    },
+    {
+      "code": "167508",
+      "exchange": "SZSE",
+      "nav": "1.6248",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:10.032224+00:00"
+    },
+    {
+      "code": "168101",
+      "exchange": "SZSE",
+      "nav": "1.1240",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:10.252455+00:00"
+    },
+    {
+      "code": "168102",
+      "exchange": "SZSE",
+      "nav": "1.1430",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:10.726139+00:00"
+    },
+    {
+      "code": "168103",
+      "exchange": "SZSE",
+      "nav": "1.2780",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:11.417507+00:00"
+    },
+    {
+      "code": "168104",
+      "exchange": "SZSE",
+      "nav": "0.9541",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:11.498996+00:00"
+    },
+    {
+      "code": "168105",
+      "exchange": "SZSE",
+      "nav": "1.7301",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:11.830760+00:00"
+    },
+    {
+      "code": "168203",
+      "exchange": "SZSE",
+      "nav": "1.0230",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:12.018096+00:00"
+    },
+    {
+      "code": "168204",
+      "exchange": "SZSE",
+      "nav": "2.0670",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:12.304892+00:00"
+    },
+    {
+      "code": "168301",
+      "exchange": "SZSE",
+      "nav": "0.8250",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:12.746578+00:00"
+    },
+    {
+      "code": "168401",
+      "exchange": "SZSE",
+      "nav": "3.5093",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:13.582693+00:00"
+    },
+    {
+      "code": "168701",
+      "exchange": "SZSE",
+      "nav": "0.8959",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:13.672908+00:00"
+    },
+    {
+      "code": "169101",
+      "exchange": "SZSE",
+      "nav": "1.2950",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:13.807176+00:00"
+    },
+    {
+      "code": "169104",
+      "exchange": "SZSE",
+      "nav": "2.4700",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:14.048473+00:00"
+    },
+    {
+      "code": "169105",
+      "exchange": "SZSE",
+      "nav": "1.8073",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:14.301117+00:00"
+    },
+    {
+      "code": "169106",
+      "exchange": "SZSE",
+      "nav": "1.0923",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:14.746466+00:00"
+    },
+    {
+      "code": "169201",
+      "exchange": "SZSE",
+      "nav": "1.1748",
+      "nav_date": "2026-12-16",
+      "source": "SZSE_OFFICIAL",
+      "fetched_at": "2026-12-17T06:25:15.583600+00:00"
+    }
+  ]
+}
