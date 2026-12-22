@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "trade_date": "20261222",
+  "previous_trade_date": "20261221",
+  "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+  "generated_at": "2026-12-22T07:32:31.981457+00:00",
+  "event_count": 3,
+  "events": [
+    {
+      "code": "159649",
+      "exchange": "SZSE",
+      "event_type": "TOTAL_CAPACITY_JUMP",
+      "severity": "HIGH",
+      "message": "Binding no-offset creation capacity (CUMULATIVE) increased from 1000 to 2000 whole baskets.",
+      "previous_value": 1000,
+      "current_value": 2000,
+      "trade_date": "20261222",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-22T07:32:30.451605+00:00"
+    },
+    {
+      "code": "512360",
+      "exchange": "SSE",
+      "event_type": "CREATION_UNIT_REDUCED",
+      "severity": "MEDIUM",
+      "message": "Creation unit fell from 3000000 to 1500000 shares.",
+      "previous_value": 3000000,
+      "current_value": 1500000,
+      "trade_date": "20261222",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-22T07:32:30.451605+00:00"
+    },
+    {
+      "code": "563550",
+      "exchange": "SSE",
+      "event_type": "CAPACITY_RULE_CHANGED",
+      "severity": "MEDIUM",
+      "message": "Binding market creation-cap rule changed from NONE to CUMULATIVE.",
+      "previous_value": null,
+      "current_value": "CUMULATIVE",
+      "trade_date": "20261222",
+      "source": "SSE_OFFICIAL+SZSE_OFFICIAL",
+      "relay_fetched_at": "2026-12-22T07:32:30.451605+00:00"
+    }
+  ]
+}
