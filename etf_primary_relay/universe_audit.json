@@ -1,0 +1,47 @@
+{
+  "total": 1755,
+  "duplicate_keys": [],
+  "counts": {
+    "exchange": {
+      "SSE": 972,
+      "SZSE": 783
+    },
+    "region_scope": {
+      "CROSS_BORDER": 257,
+      "DOMESTIC": 1466,
+      "MIXED": 32
+    },
+    "asset_class": {
+      "BOND": 53,
+      "COMMODITY": 12,
+      "EQUITY": 1663,
+      "MONEY_MARKET": 27
+    },
+    "strategy_style": {
+      "ACTIVE": 18,
+      "INDEX": 1702,
+      "UNKNOWN": 35
+    },
+    "qdii_flag": {
+      "False": 1600,
+      "None": 32,
+      "True": 123
+    },
+    "region_x_asset": {
+      "CROSS_BORDER": {
+        "EQUITY": 257
+      },
+      "DOMESTIC": {
+        "BOND": 53,
+        "COMMODITY": 12,
+        "EQUITY": 1374,
+        "MONEY_MARKET": 27
+      },
+      "MIXED": {
+        "EQUITY": 32
+      }
+    }
+  },
+  "problem_counts": {},
+  "problem_rows": []
+}
