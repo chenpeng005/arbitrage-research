@@ -3,9 +3,9 @@
 *{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#183443;font:15px/1.65 system-ui;font-variant-numeric:tabular-nums}header{background:#102e40;color:white;padding:26px 5%}main{width:92%;max-width:1460px;margin:22px auto}h1{margin:0;font-size:26px}small{color:#64808c}header small{color:#94dccd;letter-spacing:2px}section,details{background:white;border:1px solid #dee6e9;border-radius:12px;margin:14px 0;padding:16px}button,input,select{font:inherit;padding:7px 11px;border:1px solid #cedade;border-radius:7px;background:white;color:inherit;max-width:100%}button,summary,tr[data-id],th{cursor:pointer}button{background:#056e63;color:white;border:none}button:hover{background:#13515a}nav,label{display:flex;flex-wrap:wrap;gap:9px;align-items:center}input[type=number]{width:110px}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right}td,th{padding:12px;border-bottom:1px solid #edf1f3}th{background:#e6eff1;position:sticky;top:0;font-size:13px}td:first-child,th:first-child{text-align:left}tr:hover{background:#ecfaf6}b,a{color:#006e62}dialog{width:min(760px,95%);border:none;border-radius:15px;padding:25px;color:inherit}dialog::backdrop{background:#11293888}#info{background:#e0efea;padding:13px 18px;border-radius:9px}#grid{max-height:62vh;overflow:auto;padding:0}p{overflow-wrap:anywhere}#fields{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}output{display:block;margin-top:12px;color:#00695e}
 </style>
 <header><small>可转债研究　 /　一期 · 只读研究</small><h1>股性与下修</h1></header><main>
-<p id="live">正在读取行情…</p><nav><a href="../opportunities">返回机会中心</a><select id="day"></select><input id="q" placeholder="名称或代码"><select id="state"><option value="">全部下修状态</option></select><select id="sort"><option value="a">溢价率 ↑</option><option value="p">价格 ↑</option><option value="b">余额 ↑</option><option value="y">税前YTM率 ↓</option><option value="f">模拟溢价 ↑</option></select><button id="reset">重置</button><button id="download">导出筛选 CSV</button><button id="history">决策档案</button></nav>
-<details><summary>更多筛选与数据导入</summary><div id="fields"></div><label>叠加本地 JSON <input type=file id="upload" accept=".json"></label><small>仅在当前页面生效，刷新恢复。行情以日期和代码覆盖，公告按轮次和可知日保留版本。</small></details>
-<div id="info"></div><section id="grid"></section>
+<p id="live">正在读取行情…</p><nav><a href="../opportunities">返回机会中心</a><select id="day"></select><input id="q" placeholder="名称或代码"><select id="state"><option value="">全部下修状态</option></select><select id="sort"><option value="a">溢价率 ↑</option><option value="p">价格 ↑</option><option value="b">余额 ↑</option><option value="y">税前YTM率 ↓</option><option value="f">模拟溢价 ↑</option></select><button id="reset">重置</button><button id="download">导出筛选 CSV</button><button id="history">决策档案</button><button id="template">底价与决策模板</button><button id="exportArchive">导出档案</button></nav>
+<details><summary>更多筛选与数据导入</summary><div id="fields"></div><label>叠加本地 JSON <input type=file id="upload" accept=".json"></label><small>自备行情刷新后恢复，决策与底价输入保存在当前浏览器。行情以日期和代码覆盖，公告按轮次和可知日保留版本。</small></details>
+<small id="saved"></small><div id="info"></div><section id="grid"></section>
 <small>仅显示所选日期的样本。税前 YTM 来自同截面的到期赎回路径。空白项显示为 — 。导入数据需自行核实，交易状态未经核实。点击个券查看证据或试算。</small>
 <section><summary><b>下修情景试算</b>　固定股价与债价</summary><div id="calc"></div><output id="answer"></output></section>
 <dialog id="panel"><button style="float:right" onclick="this.parentNode.close()">关闭</button><div id="detail"></div></dialog></main>
@@ -20,7 +20,7 @@ function compute(r){
  let z={...r,v,a,f:null,g:null,floor:null,lim:'待核实'};
  if(r.rule===false)return {...z,lim:'无条款'};
  if(a===null||r.rule!==true||![s,k,avg20,avg1].every(valid)||![nav,other].every(x=>Number.isFinite(x)&&x>=0))return z;
- let L=[avg20,avg1,nav,other],max=Math.max(...L),floor=Math.ceil(Number(max.toFixed(10))*100-1e-9)/100;
+ let L=[avg20,avg1,nav,other],max=Math.max(...L),floor=Math.ceil(Number((max*100).toPrecision(15)))/100;
  let f=p*Math.min(k,floor)/s-100;
  return {...z,floor,f,g:a-f,lim:floor>=k?'无空间':['20日均价','前日均价','净资产','其他'].filter((_,i)=>L[i]===max).join('+')};
 }
@@ -40,7 +40,7 @@ function events(code){
  return [...map.values()].sort((a,b)=>b.date.localeCompare(a.date))
 }
 function archive(code){
- return events(code).map(e=>'<section><b>'+esc(e.name)+' · '+esc(e.result)+'</b><p>'+esc(e.date)+'　可知日 '+esc(e.known)+'</p>'+esc(e.note)+(e.url&&/^https:\/\/[A-Za-z0-9./_%?-]+$/.test(e.url)?' <a target="_blank" rel="noopener" href="'+e.url+'">公告原文 ↗</a>':'')+'</section>').join('')||'暂无可核记录，不能据此判断意愿。'
+ return events(code).map(e=>'<section><b>'+esc(e.name)+' · '+esc(e.result)+depth(e)+'</b><p>'+esc(e.date)+'　可知日 '+esc(e.known)+'</p>'+esc(e.note)+(e.url&&/^https:\/\/[A-Za-z0-9./_%?-]+$/.test(e.url)?' <a target="_blank" rel="noopener" href="'+e.url+'">公告原文 ↗</a>':'')+'</section>').join('')||'暂无可核记录，不能据此判断意愿。'
 }
 const inputs=(obj,pre)=>Object.entries(obj).map(([k,v])=>'<label>'+v+'<input type=number step=any id="'+pre+k+'"></label>').join('');
 let filters={b:'余额上限（亿）',m:'余期上限（月）',a:'溢价上限 %',y:'收益下限 %',f:'模拟上限 %',g:'改善下限（百分点）'};
@@ -52,8 +52,8 @@ function calculate(){
  $('answer').textContent=z.f===null?'请补齐参数':'约束 · '+z.lim+'　底价 '+fmt(z.floor)+' 元　溢价 '+fmt(z.a)+'% → '+fmt(z.f)+'%　改善 '+fmt(z.g)+' 个百分点'
 }
 $('calc').oninput=calculate;calculate();
-let shown=[],head=['名称','代码','债价','余额/亿','余期/月','税前YTM%','转股价值','溢价%','模拟%','改善/百分点','约束','最近决策','窗口'];
-function line(r){return [r.name,r.code,r.p,fmt(r.b),fmt(r.m),fmt(r.y),fmt(r.v),fmt(r.a),fmt(r.f),fmt(r.g),r.lim,events(r.code)[0]?.result||'待核实',r.status||windowState(r.window)]}
+let shown=[],head=['名称','代码','债价','余额/亿','余期/月','税前YTM%','转股价值','溢价%','底价','模拟%','改善/百分点','约束','最近决策','窗口'];
+function line(r){return [r.name,r.code,r.p,fmt(r.b),fmt(r.m),fmt(r.y),fmt(r.v),fmt(r.a),fmt(r.floor),fmt(r.f),fmt(r.g),r.lim,events(r.code)[0]?.result||(r.evidence?.notices?.length?r.evidence.notices.length+' 份待核':'待核实'),r.status||windowState(r.window)]}
 let ids=['day','sort','state','q',...Object.keys(filters).map(k=>'x'+k)];
 function draw(){
  let key=$('sort').value;
@@ -63,11 +63,11 @@ function draw(){
  if(db.rows.length)location.replace('#'+new URLSearchParams(ids.map(id=>[id,$(id).value])))
 }
 function show(html){$('detail').innerHTML=html;$('panel').showModal()}
-$('history').onclick=()=>show('<h2>决策档案</h2>仅列已收录轮次，按当前所选日期回放。'+archive());
+$('history').onclick=()=>show('<h2>决策档案</h2>已收录轮次按所选日期回放。公告索引单列。'+archive()+noticeList());
 $('grid').onclick=e=>{
  let tr=e.target.closest('tr[data-id]');if(!tr)return;
  let r=shown[tr.dataset.id];
- show((/^\d{6}$/.test(r.code)?'<a href="../opportunities/'+r.code+'">查看原研究</a>':'')+'<h2>'+esc(r.name)+' · '+esc(r.code)+'</h2><small>'+esc(r.date)+'　'+esc(r.src)+'</small><p>转股价值 '+fmt(r.v)+' 元　转股溢价 '+fmt(r.a)+'%</p><p>正股 '+fmt(r.s)+'　转股价 '+fmt(r.k)+'　模拟底价 '+fmt(r.floor)+'</p><p>'+esc(r.status||windowState(r.window))+'　最快天数假设未来有效交易日全部命中。</p><button id="use">带入试算</button><h3>机会中心 · 本期下修研究</h3><p>'+esc(r.summary||'暂无同批次下修摘要')+'</p><h3>历史决策</h3>'+archive(r.code));
+ show((/^\d{6}$/.test(r.code)?'<a href="../opportunities/'+r.code+'">查看原研究</a>':'')+'<h2>'+esc(r.name)+' · '+esc(r.code)+'</h2><small>'+esc(r.date)+'　'+esc(r.src)+'</small><p>转股价值 '+fmt(r.v)+' 元　转股溢价 '+fmt(r.a)+'%</p><p>正股 '+fmt(r.s)+'　转股价 '+fmt(r.k)+'　模拟底价 '+fmt(r.floor)+'</p><p>'+esc(r.status||windowState(r.window))+'　最快天数假设未来有效交易日全部命中。</p>'+facts(r)+'<button id="use">带入试算</button><h3>机会中心 · 本期下修研究</h3><p>'+esc(r.summary||'暂无同批次下修摘要')+'</p><h3>历史决策</h3>'+archive(r.code)+noticeList(r.code));
  $('use').onclick=()=>{for(let k in params)$('c'+k).value=r[k]??'';calculate();$('panel').close();$('calc').scrollIntoView()}
 };
 $('download').onclick=()=>{
@@ -79,12 +79,101 @@ init();let query=new URLSearchParams(location.hash.slice(1));
 for(let id of ids){let el=$(id);if(query.has(id)&&id!=='day'&&id!=='state')el.value=query.get(id);el.oninput=draw}
 $('reset').onclick=()=>{for(let id of ids){let el=$(id);if(el.tagName==='SELECT')el.selectedIndex=0;else el.value=''}draw()};
 $('upload').onchange=async e=>{try{
- let {rows=[],events=[]}=JSON.parse(await e.target.files[0].text());
+ let {rows=[],events=[],floors=[]}=JSON.parse(await e.target.files[0].text());
  for(let r of [...rows,...events])if(typeof r.code!=='string'||typeof r.name!=='string'||!/^\d{6}$/.test(r.code)||!/^\d{4}-\d\d-\d\d$/.test(r.date)||!r.name)throw Error('代码或日期缺失');
  for(let r of rows){if(typeof r.src!=="string"||!r.src||!valid(r.p))throw Error('缺少来源或价格');windowState(r.window)}
- for(let r of events)if(typeof r.known!=="string"||typeof r.result!=="string"||!r.known||!r.cycle||!r.result||r.known<r.date)throw Error('检查决策轮次和日期');
- db.rows=[...new Map([...db.rows,...rows].map(r=>[r.date+String(r.code),r])).values()];db.events.push(...events);init();draw()
+ for(let r of events)if(!/^\d{4}-\d\d-\d\d$/.test(r.known)||typeof r.cycle!=="string"||!r.url||typeof r.known!=="string"||typeof r.result!=="string"||!r.known||!r.cycle||!r.result||r.known<r.date)throw Error('检查决策轮次和日期');
+ if(rows.length&&floors.length)throw Error('请先导入行情，再单独导入底价');
+ applyInputs(floors);
+ db.floors=[...new Map([...(db.floors||[]),...floors].map(x=>[x.date+x.code,x])).values()];
+ db.rows=[...new Map([...db.rows,...rows].map(r=>[r.date+String(r.code),r])).values()];db.events=[...new Map([...db.events,...events].map(x=>[JSON.stringify([x.code,x.cycle,x.known]),x])).values()];init();draw();persist();$('upload').value=''
 }catch(err){alert('导入失败 '+err.message)}};
+// All imported trading amounts in yuan, volumes in individual shares.
+function floorInput(x){
+ if(!x.terms||typeof x.source!=="string"||!x.source||!/^\d{4}-\d\d-\d\d$/.test(x.known)||x.known>x.date)throw Error('缺少条款来源或可知日');
+ const t=x.terms,d=x.days;
+ if(t.rule===false)return {rule:false};
+ if(t.rule!==true||typeof t.navRequired!=='boolean'||!Number.isFinite(t.other)||t.other<0||t.precision!=='ceil_cent')throw Error('未核实限制或精度');
+ if(t.navRequired&&!valid(t.nav))throw Error('缺少适用的净资产底价');
+ if(!valid(x.k)||!valid(x.s)||!Array.isArray(d)||d.length!==20||x.complete!==true)throw Error('需确认20个连续有效交易日及除权处理');
+ let amount=0,volume=0;
+ for(let [i,row] of d.entries()){
+   if(!/^\d{4}-\d\d-\d\d$/.test(row.date)||row.date>x.date||(i&&row.date<=d[i-1].date)||!valid(row.amount)||!valid(row.volume))throw Error('成交数据缺失、重复或越界');
+   amount+=row.amount;volume+=row.volume;
+ }
+ if(d[19].date!==x.date)throw Error('行情未到估值日');
+ return {rule:true,k:x.k,s:x.s,avg20:amount/volume,avg1:d[19].amount/d[19].volume,nav:t.navRequired?t.nav:0,other:t.other,proof:x.source};
+}
+function labelNotice(title){
+ if(/预计|可能触发|提示性|即将|调整转股价格|分红/.test(title))return '提示';
+ if(/不向下修正|不下修|暂不修正/.test(title))return '不修公告';
+ if(/提议|提案/.test(title))return '提议';
+ if(/股东大会|股东会/.test(title))return '表决待核';
+ if(/向下修正|下修/.test(title))return '修正公告待核';
+ return '待核实';
+}
+function leads(code){
+ let unique=new Map();
+ for(let r of db.rows){
+   if(r.date!==$('day').value||code&&code!==r.code)continue;
+   for(let x of r.evidence?.notices||[]){
+     let url=x['定位'],date=x['日期'],title=x['标题'];
+     if(typeof title!=='string'||!/^https?:\/\/[^\s"<>]+$/.test(url)||!/^\d{4}-\d\d-\d\d$/.test(date)||date>r.date)continue;
+     unique.set(r.code+'|'+url.split('#')[0],{code:r.code,name:r.name,title,date,url,note:x['支持内容'],type:labelNotice(title)});
+   }
+ }
+ return [...unique.values()].sort((a,b)=>b.date.localeCompare(a.date));
+}
+function noticeList(code){
+ const a=leads(code);
+ return '<h3>原研究公告索引 · '+a.length+' 份</h3><small>按链接去重。标题分类仅供检索，未核轮次不计入历史决策。</small>'+a.map(x=>'<section><b>'+esc(x.name)+' · '+x.type+'</b>　'+esc(x.date)+'<p><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+esc(x.title)+'</a></p>'+esc(x.note)+'</section>').join('');
+}
+function depth(e){
+ if(!e.effective||e.effective>$('day').value||![e.oldK,e.newK,e.floor].every(valid)||e.oldK<=e.floor||e.newK<e.floor||e.newK>=e.oldK)return '';
+ return '　下修充分度 '+fmt((e.oldK-e.newK)/(e.oldK-e.floor)*100)+'%';
+}
+function facts(r){
+ const x=r.evidence||{},f=x.facts||{};
+ let missing=['s','k','avg20','avg1','nav','other'].filter(k=>!Number.isFinite(r[k])).map(k=>params[k]);
+ let latest=f.last_revision_effective_date;
+ return '<section><b>模拟底价依据</b><p>'+esc(r.rule===false?'无下修条款':r.rule===true&&!missing.length&&r.avg20>0&&r.avg1>0?'20日均价 '+r.avg20.toFixed(5)+' · 前日 '+r.avg1.toFixed(5)+' · 净资产限制 '+r.nav+' · 其他 '+r.other+' · '+r.proof:'待核实 '+missing.join('、')+' 及适用条款')+'</p>审计每股净资产 '+fmt(x.nav)+' · '+(x.applies===true?'适用':x.applies===false?'不适用':'适用性未知')+
+ (latest&&latest<=r.date?'<p>研究记录最近生效日 '+esc(latest)+' · '+fmt(f.last_revision_before_k)+' → '+fmt(f.last_revision_after_k)+' · 当时动态底价 '+fmt(f.last_revision_dynamic_floor)+'</p>':'')+'</section>';
+}
+function applyInputs(batch){
+ if(!Array.isArray(batch))throw Error('floors 需为数组');
+ let changes=batch.map(x=>{
+   let row=db.rows.find(r=>r.code===x.code&&r.date===x.date);
+   if(!row)throw Error('找不到同日行情 '+x.code);
+   let u=floorInput(x);
+   if(u.rule&&valid(row.v)&&Math.abs(100*u.s/u.k-row.v)>0.02)throw Error('转股价值与同日行情不符 '+x.code);
+   return [row,u];
+ });
+ changes.forEach(([r,u])=>Object.assign(r,u));
+}
+function saveJson(name,object){
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(object,null,2)],{type:'application/json'}));a.download=name;a.click()
+}
+$('template').onclick=()=>saveJson('底价与决策模板.json',{说明:'删除未使用的数组项。金额元、成交股数股。20条按日期升序，核实日历和除权后设complete为true。其他底价已核实不存在才填0。事件同一轮沿用cycle，每次更新用新known和完整快照。',floors:[{code:'',date:$('day').value,source:'',known:'',complete:false,s:null,k:null,terms:{rule:null,navRequired:null,nav:null,other:null,precision:'ceil_cent'},days:Array.from({length:20},()=>({date:'',amount:null,volume:null}))}],events:[{name:'',code:'',cycle:'',date:'',known:'',result:'',note:'',url:'',oldK:null,newK:null,floor:null,effective:''}]});
+$('exportArchive').onclick=()=>saveJson('下修档案.json',{events:db.events,notices:leads(),floors:db.floors||[]});
+
+const storageKey='equity-archive-v1:'+location.pathname;
+function persist(){
+ try{
+   localStorage.setItem(storageKey,JSON.stringify({events:db.events,floors:db.floors||[]}));
+   $('saved').textContent='决策与底价输入已保存在本浏览器，可导出备份。';
+ }catch(e){$('saved').textContent='本机存储不可用，请导出备份。'}
+}
+function restore(){
+ try{
+   const saved=JSON.parse(localStorage.getItem(storageKey)||'null');
+   if(!saved)return;
+   db.events=[...new Map([...db.events,...saved.events].map(x=>[JSON.stringify([x.code,x.cycle,x.known]),x])).values()];
+   db.floors=saved.floors;
+   applyInputs(db.floors.filter(x=>db.rows.some(r=>r.code===x.code&&r.date===x.date)));
+   $('saved').textContent='已恢复本浏览器保存的决策和同日底价输入。';
+ }catch(e){$('saved').textContent='未能恢复全部本机数据，请核对档案。'}
+}
+
 function marketRows(market,view){
  const date=String(market.market_cutoff||'').slice(0,10);
  if(!/^\d{4}-\d\d-\d\d$/.test(date)||!market.rows?.length)throw Error('行情日期或数据缺失');
@@ -94,7 +183,10 @@ function marketRows(market,view){
    const code=String(r.bond_code).padStart(6,'0');
    const revision=byCode.get(code)?.paths?.find(p=>p.path_id==="DOWNWARD_REVISION");
    const path=byCode.get(code)?.paths?.find(p=>p.path_id==='MATURITY_CASH');
-   return {code,date,status:revision?.current_event_state_text,summary:revision?.quick_judgment,name:r.bond_name,p:r.P,v:r.trusted_CV,b:r.remaining_size,m:r.remaining_months,
+   const evidence=revision?.revision_inputs;
+   const k=evidence?.facts?.['转股价格'],s=evidence?.stock;
+   const consistent=valid(k)&&valid(s)&&valid(r.trusted_CV)&&Math.abs(100*s/k-r.trusted_CV)<0.02;
+   return {code,date,evidence,s:consistent?s:undefined,k:consistent?k:undefined,nav:evidence?.applies===false?0:evidence?.applies===true?evidence.nav:undefined,status:revision?.current_event_state_text,summary:revision?.quick_judgment,name:r.bond_name,p:r.P,v:r.trusted_CV,b:r.remaining_size,m:r.remaining_months,
      y:Number.isFinite(path?.ytm_pct)?path.ytm_pct:null,
      src:'藏宝图 '+market.snapshot_id+' · '+(same?'同截面机会中心':'无同截面机会数据')};
  });
@@ -109,12 +201,12 @@ async function loadLive(){
  try{
    const [market,view]=await Promise.all([read('market-map/view'),read('opportunity/view/latest').catch(()=>null)]);
    const rows=marketRows(market,view);
-   db.rows=rows;
+   db.rows=rows;restore();
    init();
    if(query.has('state'))$('state').value=query.get('state');
    if(query.has('day')&&rows.some(r=>r.date===query.get('day')))$('day').value=query.get('day');
    draw();
-   status.textContent='行情截面 '+market.market_cutoff+' · '+market.source_type+' · '+rows.length+' 只 · 下修状态 '+rows.filter(r=>r.status).length+' 只 · 同截面税前 YTM '+rows.filter(r=>r.y!==null).length+' 只 · 未加载完整条款和公告，手工导入仅在本页有效';
+   status.textContent='行情截面 '+market.market_cutoff+' · '+market.source_type+' · '+rows.length+' 只 · 下修状态 '+rows.filter(r=>r.status).length+' 只 · 同截面税前 YTM '+rows.filter(r=>r.y!==null).length+' 只 · 未加载完整条款和公告，决策和底价输入按浏览器保存';
  }catch(e){status.textContent='未取得系统数据，请检查登录状态或刷新。'+e.message}
 }
 loadLive();
