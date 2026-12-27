@@ -946,6 +946,24 @@ def _quick_judgment(path: dict[str, Any]) -> str | None:
     return None
 
 
+def revision_inputs(path: dict[str, Any]) -> dict[str, Any]:
+    """Project only already-visible facts. Never promote research prose to contract data."""
+    result = path.get("path_result") or {}
+    economic = path.get("economic_judgment") or {}
+    evidence = _evidence_view(result.get("key_evidence")) if isinstance(result.get("key_evidence"), list) else []
+    return {
+        "stock": economic.get("stock_price"),
+        "nav": economic.get("audited_nav"),
+        "applies": economic.get("nav_floor_applicable"),
+        "facts": {k: v for k, v in translate_object(result.get("fact_spine") or {}).items()
+                  if k in ("转股价格", "last_revision_before_k", "last_revision_after_k",
+                           "last_revision_effective_date", "last_revision_dynamic_floor")}
+                 if isinstance(result.get("fact_spine"), dict) else {},
+        "notices": [x for x in evidence if str(x.get("定位")).startswith(("https://", "http://"))
+                    and re.search(r"修正|下修|股东会|股东大会", str(x.get("标题")))],
+    }
+
+
 def build_opportunity_card(
     record: dict[str, Any],
     *,
@@ -978,6 +996,7 @@ def build_opportunity_card(
             "ytm_pct": ytm_pct,
             "metrics": _metrics(path_id, path.get("economic_judgment") or {}),
             "quick_judgment": _quick_judgment(path),
+            **({"revision_inputs": revision_inputs(path)} if path_id == "DOWNWARD_REVISION" else {}),
             "floor_class": "保底型" if is_floor else "非保底型",
         })
     floor_class, floor_reason = _bond_floor_class(record)
@@ -1016,3 +1035,4 @@ def build_opportunity_list(
             for record in records
         ],
     }
+
